@@ -5,9 +5,9 @@
 }
 
 :root{
-    --tekst: rgb(177, 145, 95);
-    --background: #ede3dd;
-    --dark-background: #b49c8d;
+    --tekst: #144471;
+    --background: #edeff3;
+    --dark-background: #aec4e4;
 
 }
 
@@ -66,12 +66,14 @@ article{
     left: 60px;
     transform: translateY(-50%);
     text-align: left;
+    color: var(--tekst);
 }
 
 .hero-text h1{
     font-size: 4rem;
     letter-spacing: 2px;
     margin-bottom: 20px;
+    color: var(--tekst);
 }
 
 .hero-text p{
@@ -82,8 +84,8 @@ article{
 
 .hero-btn{
     display: inline-block;
-    background-color: #d4a5a5;
-    color: white;
+    background-color: #bad6e9;
+    color: var(--tekst);
     padding: 14px 32px;
     border-radius: 30px;
     text-decoration: none;
@@ -92,7 +94,7 @@ article{
 }
 
 .hero-btn:hover{
-    background-color: #c48f8f;
+    background-color: #bad6e9;
 }
 
 
@@ -102,7 +104,7 @@ article{
     gap: 150px;
     padding-top: 30px;
     padding-bottom: 30px;
-    background-color: #f0ece4;
+    background-color: var(--dark-background);
 }
 
 .fordel{
@@ -120,7 +122,7 @@ article{
 .fordel h2{
     font-size: 0.85rem;
     letter-spacing: 0.5px;
-    color: #7a2e2e;
+    color: #144471;
     font-weight: 600;
 }
 
@@ -145,7 +147,7 @@ h3{
     text-align: center;
     font-size: 5rem;
     font-weight: bolder;
-    color:#c48f8f;
+    color:#144471;
     margin-top: 80px;
 }
 
@@ -183,7 +185,7 @@ margin-top: 30px;
 .citat h4{
     font-size: 1.3rem;
     letter-spacing: 0.5px;
-    color: #7a2e2e;
+    color: #144471;
     font-weight: 600;
 }
 
@@ -200,6 +202,7 @@ footer{
 
 .info h5{
     margin-bottom: 10px;
+    color: var(--tekst);
 }
 
 h5{
@@ -210,6 +213,7 @@ h5{
     list-style: none;
     padding: 0;
     margin: 0;
+    color: var(--tekst);
 }
 
 .info li{
