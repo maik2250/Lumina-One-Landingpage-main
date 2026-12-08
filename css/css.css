@@ -18,11 +18,19 @@ body{
 }
 
 nav {
+    position: relative;
     top: 0;
 }
 
-nav a img{
-    height: 100px;
+nav .nav-logo {
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+    line-height: 0;
+}
+
+nav .nav-logo img {
+    height: 150px;
     width: auto;
 }
 
